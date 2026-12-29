@@ -1,5 +1,5 @@
 Products Wiki · GitHub Pages
-https://nemo-crypto.github.io/products-wiki/
+https://crypto-virtuos.github.io/product-wiki/
 
 在公开仓库 crypto-virtuos/product-wiki 的 wiki 目录维护文档与阅读器。
 在仓库 Settings → Pages 中选择 GitHub Actions 作为发布来源。
